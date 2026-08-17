@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.env
+
+*.pyc
+*.pyo
+
+logs/
+
+data/results.json
+data/verification.json
+data/analysis.json
+data/failed.json
